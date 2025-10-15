@@ -1,0 +1,6 @@
+age,salary,city,gender
+25.0,50000.0,Delhi,M
+30.0,54000.0,Mumbai,F
+,58000.0,Delhi,F
+40.0,,Chennai,
+35.0,62000.0,,M
